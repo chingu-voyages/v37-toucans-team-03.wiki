@@ -16,7 +16,9 @@ A backlog item should be designed to be done in one Sprint, i.e. in one week. If
 
 ## ZenHub Board
 
+We should practice using this board to track our issues and design sprints.
 
+/* ------------------------------------------------------------------------------------- */
 
 WEEK TWO SPRINT
 
