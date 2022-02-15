@@ -20,7 +20,7 @@ We should practice using this board to track our issues and design sprints.
 
 /* ------------------------------------------------------------------------------------- */
 
-WEEK TWO SPRINT
+## WEEK TWO SPRINT
 
 Product Owner: INSERT NAME
 
